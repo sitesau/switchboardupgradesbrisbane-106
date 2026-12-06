@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1106,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesbrisbane-106",
+  "project": "electrical-switchboard-upgrades-brisbane-red-flags-71e8af037c0d",
+  "parent_t1_ref": "switchboardupgradesbrisbane-152",
+  "node_role": "feeder",
+  "money_target": "switchboardupgradesbrisbane.au",
+  "primary_kw": "electrical switchboard upgrades brisbane red flags",
+  "intended_url": "https://sites-e470-2.web.app/electrical-switchboard-upgrades-brisbane-red-flags-71e8af037c0d/",
+  "tier": "T2",
+  "writeback_nonce": "b4ea8f23a3f30f55",
+  "links": [
+    {
+      "target_url": "http://electrical-switchboard-upgrades-brisbane-d5f5420e06a3515df893b2.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "the electrical switchboard upgrades brisbane overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
